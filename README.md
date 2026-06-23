@@ -1,0 +1,1 @@
+A simple quiz game made in Go language. The user must answer all the questions in a set amount of time. If time runs out, the quiz ends. At the end, the number of questions right and questions wrongs are shown. The questions are stored in problems.csv file. The code utilizes important techniques CSV file reading, threads (goroutines) and channels in order to work.
